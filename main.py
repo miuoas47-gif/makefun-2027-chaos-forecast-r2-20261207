@@ -7,7 +7,7 @@ Python stdlib only, no arguments, exit 0.
 
 import os
 
-LINE = "2027 forecast: your fridge unionizes, your toaster files a complaint, and the cloud goes down the week you finally back everything up."
+LINE = "2027 forecast: the fridge unionizes, the toaster sues for overtime, and the cloud goes down the one week you finally back up your photos."
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 
